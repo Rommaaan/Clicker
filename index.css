@@ -1,0 +1,12 @@
+@import url('src/css/main.css');
+@import url('src/css/line.css');
+@import url('src/css/bottom.css');
+
+
+body {
+    background: linear-gradient(250deg, #FF9F9F 25%, #A69EFF 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 720px;
+}

@@ -1,0 +1,16 @@
+.main {
+    background-color: white;
+    /* display: flex; */
+    /* justify-content: center; */
+    width: 800px;
+    height: 500px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px rgb(84, 84, 84);
+}
+
+.main__block__text {
+    font-size: 65px;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+}
